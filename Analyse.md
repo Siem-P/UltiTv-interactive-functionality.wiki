@@ -9,19 +9,8 @@ Ik heb gekozen voor de volgende user story:
 
 > [#16](https://github.com/fdnd-agency/ultitv/issues/16) As a player I want to be able to fill in my story with information to be used by the commentators during a game.
 
+<hr>
 
-## Best practices analyse
-
-* Custom properties
-  - Dry code. Use when repeating lots of the same code for the same styling
-* Commenting sections in code (ejs, CSS, JavaScript)
-* Semantics
-  - Do elements have meaning,
-* Consistent 
-* Readability - Indenting ( Use formatting tools - examp. Prettier)
-* White spacing
-* Naming things (camelCasing - English names)
-* Visual hiërarchie
 
 
 
