@@ -18,6 +18,23 @@ Hier heb ik geanalyseert over wat ik in de verschillende fases van de dev-lifecy
 
 ### Woensdag
 
+### Donderdag
+
+Vandaag ben ik op de differentiatie bezig geweest met opzetten van een formulier op nieuwe spelers te kunnen posten naar https://api.ultitv.fdnd.nl/docs/players. Ik heb een form gebouwd in `newPlayer.ejs` om te kunnen testen met het posten van een nieuwe speler.
+
+<img width="855" alt="Screenshot 2023-03-23 at 16 18 15" src="https://user-images.githubusercontent.com/64197688/227250057-e084a49a-898f-48ca-b66a-a529b91fe37f.png">
+
+Deze form heb ik gemaakt aan de van de API van Joost en Justus. De vereiste structuur om hier data te kunnen posten is als volgt:
+
+
+<img width="596" alt="Screenshot 2023-03-23 at 16 21 58" src="https://user-images.githubusercontent.com/64197688/227251142-8e5b3490-9412-464b-846c-c09e0feae86d.png">
+
+Dit werkte alleen niet, na meerdere uren te besteden om dit proberen op te lossen. Heb ik Insomnia opgestart en een POST request gedaan.
+
+
+
+
+
 ## Week 2
 
 ## Week 3
