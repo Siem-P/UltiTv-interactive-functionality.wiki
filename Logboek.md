@@ -29,11 +29,3 @@ Deze form heb ik gemaakt aan de van de API van Joost en Justus. De vereiste stru
 Dit werkte alleen niet, na meerdere uren te besteden om dit proberen op te lossen. Heb ik Insomnia opgestart en een POST request gedaan. Hier kreeg ik een `"Internal Error 500"`, tot hier heb ik geprobeerd om oplossingen te zoeken. 
 
 <img width="979" alt="Screenshot 2023-03-23 at 16 25 48" src="https://user-images.githubusercontent.com/64197688/227254577-c192f835-0233-44a3-9c17-d592d79e6f37.png">
-
-
-
-
-
-## Week 2
-
-## Week 3
