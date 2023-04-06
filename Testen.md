@@ -9,5 +9,5 @@ Een paar feedback puntjes aan mijzelf heb ik opgeschreven voor de volgende sprin
 
 ## Code & Design review - 31 maart
 
-Mijn website is getest op de telefoon, tablet
+Mijn website is getest op de telefoon, tablet. Hierbij heb ik wat responsive issues gekregen die lieten zien dat mijn website niet overzichtelijk was op een kleiner scherm.
 
