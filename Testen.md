@@ -12,6 +12,8 @@ Een paar feedback puntjes aan mijzelf heb ik opgeschreven voor de volgende sprin
 Mijn website is getest op de telefoon, tablet. Hierbij heb ik wat responsive issues gekregen die lieten zien dat mijn website niet overzichtelijk was op een kleiner scherm.
 
 
+## Retrospect - 6 april
+
 
 Tijdens de retrospect hebben mijn teamleden en ik feedback gekregen van Tom & Milan. Van iedereen heb ik netjes de feedback opgeschreven, omdat ik daar uiteindelijk ook wat aan heb. 
 
