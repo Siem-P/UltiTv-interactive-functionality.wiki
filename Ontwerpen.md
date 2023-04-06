@@ -26,3 +26,8 @@ Ik heb bedacht om met een soort blokken te werk te gaan. Deze staan in een `grid
 | Breakdown van grid template | Redesigned grid template
 
 
+| Control Flow |
+| :---: |
+| <img src="https://user-images.githubusercontent.com/64197688/230306830-cdb16c32-4bca-4302-a280-5053a2a3118b.jpg" width="600"> |
+
+
