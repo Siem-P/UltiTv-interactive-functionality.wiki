@@ -11,3 +11,10 @@ Een paar feedback puntjes aan mijzelf heb ik opgeschreven voor de volgende sprin
 
 Mijn website is getest op de telefoon, tablet. Hierbij heb ik wat responsive issues gekregen die lieten zien dat mijn website niet overzichtelijk was op een kleiner scherm.
 
+
+
+Tijdens de retrospect hebben mijn teamleden en ik feedback gekregen van Tom & Milan. Van iedereen heb ik netjes de feedback opgeschreven, omdat ik daar uiteindelijk ook wat aan heb. 
+
+In de volgende sprint kan ik terugkijken naar deze punten en mijn website hierop verbeteren. 
+
+![New Drawing 4](https://user-images.githubusercontent.com/64197688/230379584-4a422930-a5e6-4bd2-ae6e-07fe50456e8c.jpg)
