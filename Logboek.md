@@ -12,9 +12,6 @@ Hier heb ik geanalyseert over wat ik in de verschillende fases van de dev-lifecy
 
 <img width="800" src="https://user-images.githubusercontent.com/64197688/227169877-57a378de-a0c3-4323-b0a8-83a9b02ef44e.jpg">
 
-
-### Woensdag
-
 ### Donderdag
 
 Vandaag ben ik op de differentiatie bezig geweest met opzetten van een formulier op nieuwe spelers te kunnen posten naar https://api.ultitv.fdnd.nl/docs/players. Ik heb een form gebouwd in `newPlayer.ejs` om te kunnen testen met het posten van een nieuwe speler.
