@@ -11,6 +11,8 @@ Een paar feedback puntjes aan mijzelf heb ik opgeschreven voor de volgende sprin
 
 Mijn website is getest op de telefoon, tablet. Hierbij heb ik wat responsive issues gekregen die lieten zien dat mijn website niet overzichtelijk was op een kleiner scherm.
 
+Ook is er getest op verschillende browsers. Chrome, Arc en Opera. Voornamelijk geen gekke dingen gezien, omdat ik niet veel client-side JavaScript gebruik op mijn site. 
+
 
 ## Retrospect - 6 april
 
