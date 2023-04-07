@@ -16,7 +16,6 @@ Ook is er getest op verschillende browsers. Chrome, Arc en Opera. Voornamelijk g
 
 ## Retrospect - 6 april
 
-
 Tijdens de retrospect hebben mijn teamleden en ik feedback gekregen van Tom & Milan. Van iedereen heb ik netjes de feedback opgeschreven, omdat ik daar uiteindelijk ook wat aan heb. 
 
 In de volgende sprint kan ik terugkijken naar deze punten en mijn website hierop verbeteren. 
