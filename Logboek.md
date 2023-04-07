@@ -26,3 +26,9 @@ Deze form heb ik gemaakt aan de van de API van Joost en Justus. De vereiste stru
 Dit werkte alleen niet, na meerdere uren te besteden om dit proberen op te lossen. Heb ik Insomnia opgestart en een POST request gedaan. Hier kreeg ik een `"Internal Error 500"`, tot hier heb ik geprobeerd om oplossingen te zoeken. 
 
 <img width="979" alt="Screenshot 2023-03-23 at 16 25 48" src="https://user-images.githubusercontent.com/64197688/227254577-c192f835-0233-44a3-9c17-d592d79e6f37.png">
+
+<br>
+Oplossing:  <br>
+De uiteindelijke oplossing was het maken van een nieuw object en deze mee te geven met `req.body.answers` 
+
+<img src="https://user-images.githubusercontent.com/64197688/230627263-59ca056e-c399-41cc-9a70-5077e84ed5c6.png" width="600">
