@@ -9,7 +9,7 @@ Tijdens forken van de repository heb ik wat bestanden moeten verplaatsen en wijz
 * Nieuw script toegevoegd voor het testen van de web-app - `"devStart": nodemon index.js`
 * `Dotenv` en `nodemon` zijn packages die ik heb geïnstalleerd, nodemon voor de efficiëntere bouw/test methode. dotenv heb ik nog niet toegepast in mijn project, maar dat komt later nog. 
 
-![image](https://user-images.githubusercontent.com/64197688/225722684-1249f915-e680-46a3-8e9e-628fddddee88.png)
+![image](https://user-images.githubusercontent.com/64197688/230656026-2105650e-5578-4173-8f89-c6356807aa3e.png)
 
 
 Op de onderstaande foto is mijn mappenstructuur te zien. Ik heb een nieuw mapje aangemaakt genaamd 'Private'. Hier zet ik bestanden in die niet worden meegegeven aan de client. Hier kan ik bestanden zoals api's plaatsen.
@@ -21,7 +21,7 @@ Op de onderstaande foto is mijn mappenstructuur te zien. Ik heb een nieuw mapje 
 
 Na het rechtzetten van de mappenstructuur en doe ik `npm install` om alle de benodigde node_modules te downloaden naar mijn project.
 
-![image](https://user-images.githubusercontent.com/64197688/225753291-d1ddb1a0-e1e5-445c-921a-bb3ff8d26573.png)
+![image](https://user-images.githubusercontent.com/64197688/230656102-5c5fb179-2e8f-44a6-a475-f213b606253f.png)
 
 
 ## Bouwen van de applicatie
