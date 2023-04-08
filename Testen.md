@@ -14,9 +14,7 @@ Mijn website is getest op de telefoon, tablet. Hierbij heb ik wat responsive iss
 Ook is er getest op verschillende browsers. Chrome, Arc en Opera. Voornamelijk geen gekke dingen gezien, omdat ik niet veel client-side JavaScript gebruik op mijn site. 
 
 
-![presentatie](https://user-images.githubusercontent.com/64197688/230729471-bf541a9c-65ab-4213-ad2d-6513c1d17a83.jpg)
-
-
+<img src="https://user-images.githubusercontent.com/64197688/230729471-bf541a9c-65ab-4213-ad2d-6513c1d17a83.jpg" width="600">
 ## Retrospect - 6 april
 
 Tijdens de retrospect hebben mijn teamleden en ik feedback gekregen van Tom & Milan. Van iedereen heb ik netjes de feedback opgeschreven, omdat ik daar uiteindelijk ook wat aan heb. 
